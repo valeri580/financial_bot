@@ -1,0 +1,8 @@
+# Основные зависимости
+aiogram==3.4.1          # Telegram Bot API framework
+aiohttp==3.9.1           # HTTP client/server
+requests==2.31.0         # HTTP library for API calls
+
+# Дополнительные зависимости (опционально)
+python-dotenv==1.0.0     # Environment variables
+asyncio-mqtt==0.16.1     # MQTT support (если нужно)
